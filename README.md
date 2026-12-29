@@ -225,8 +225,11 @@ npm run dev
 ---
 
 ## Project Demo
-*Demo video link: To be added after recording the walkthrough.*  
-*(You can also run the live prototype locally in 2 commands using the steps above.)*
+
+![VyapaarMitra AI Project Demo Preview](demo/vyapaarmitra_ai_demo.gif)
+
+- **Watch / Download Full 720p HD Demo Video (~29s):** [demo/vyapaarmitra_ai_demo.webm](demo/vyapaarmitra_ai_demo.webm)
+- *(Shows the live Overview Dashboard, Sales Analytics, AI Business Detective running on sample DEMO DATA across all 8 charts, and Evidence-First cross-metric findings.)*
 
 ---
 
